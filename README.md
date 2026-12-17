@@ -81,3 +81,6 @@ npm test
 - After 8 failed sign-ins for an email within 15 minutes, further attempts are blocked for the rest of that window.
 - State-changing requests must be JSON and come from the same origin.
 - All access checks happen on the server. The browser only receives the projects and tasks the person is allowed to see.
+
+
+              
