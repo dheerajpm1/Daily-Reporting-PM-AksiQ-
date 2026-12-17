@@ -1,0 +1,21 @@
+{
+  "name": "daily-task-report",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kanban daily task report with history, reminders, shared projects and a super admin",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "db:setup": "node scripts/setup-db.mjs",
+    "build": "node scripts/setup-db.mjs",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.9.6",
+    "pg": "^8.13.1"
+  }
+}
